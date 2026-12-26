@@ -1,0 +1,806 @@
+{
+ "title": "She couldn't believe it",
+ "story": "A broke young man takes his girlfriend to an expensive restaurant and cannot pay. A stranger in the restroom shows him an app. He earns the money before dessert, and one year later he lives the dream.",
+ "changes": "Same scenes, order, framing and lines. New faces for everybody. Only the phone lesson is about our product, and a closing line with the keyword is added.",
+ "language": "en",
+ "layout": "square",
+ "style": "3D Pixar-style animated film, stylized proportions, big expressive eyes, smooth skin, glossy cinematic render, warm filmic light, shallow depth of field, never photoreal",
+ "sets": {
+  "restaurant": "Upscale candlelit seafood restaurant at night, round table with a white tablecloth, small candle in a glass holder, black leather menu, wine and water glasses, a huge glowing blue aquarium full of giant lobsters along the back wall, dark plum walls, warm gold sconces, other diners softly blurred.",
+  "restroom": "Luxury restaurant restroom, black marble counter with white sinks, gold faucets, tall warm gold wall sconces, a large gold-framed mirror, beige tiled walls, warm soft light.",
+  "beach": "Wide sandy shoreline at sunset, gentle waves, wet sand that mirrors the light, warm orange sky with thin clouds, soft golden backlight.",
+  "home": "Bright cozy room with pale walls, a window with soft daylight, a rug on a wooden floor, simple warm furniture, gently blurred.",
+  "snow street": "Snowy city street at night with warm shop windows, string lights, old street lamps, parked cars under snow, falling snowflakes.",
+  "family dining room": "Warm holiday dining room, chandelier, long wooden table with roast turkey and many dishes, framed pictures, a snowy window at night behind.",
+  "winter restaurant": "Candlelit restaurant at night in winter, a table in front of a large window with snow falling outside, dark red leather seats, warm low light."
+ },
+ "characters": {
+  "MIA": {
+   "role": "the girlfriend, early 20s",
+   "look": "young woman in her early 20s, long straight glossy chestnut-brown hair parted in the middle, big warm brown eyes, soft round cheeks, small nose, full lips, warm tan skin, small gold hoop earrings",
+   "outfit": "elegant deep red-wine satin evening dress with thin straps and a fitted waist, thin gold necklace with a small heart, strappy gold heels",
+   "voice": "young woman, early 20s, warm, bubbly, playful American voice, always the same voice",
+   "expressions": [
+    "delighted smile",
+    "sly playful grin",
+    "worried and concerned",
+    "impressed surprised smile"
+   ],
+   "ref_shot": "S01"
+  },
+  "RYAN": {
+   "role": "the boyfriend, mid 20s",
+   "look": "young man in his mid 20s, short dark-brown wavy hair, fuller on top with neatly faded sides, thick dark eyebrows, hazel-brown eyes, straight nose, sharp jaw with light stubble, light olive skin, tall athletic build",
+   "outfit": "black short-sleeve camp-collar shirt with the top two buttons open, thick silver chain, silver watch on the left wrist, silver bracelet on the right wrist, slim dark jeans, white sneakers",
+   "voice": "young man, mid 20s, smooth, confident American voice, nervous when the line says so, but always the same voice",
+   "expressions": [
+    "smug confident smile",
+    "panicked wide eyes with open mouth",
+    "sweating, dripping wet face",
+    "gritted teeth, intense focus"
+   ],
+   "ref_shot": "S03"
+  },
+  "WAITER": {
+   "role": "the snooty waiter, 50s",
+   "look": "tall thin man in his 50s, slicked-back black hair with grey temples, thin black curled mustache, long pointed nose, heavy-lidded snooty eyes, slim face",
+   "outfit": "crisp white long-sleeve shirt, black bow tie, black waistcoat, black trousers, polished black shoes, small black notepad and silver pen in his hands",
+   "voice": "man in his 50s, dry, nasal, snooty, refined voice, always the same voice",
+   "expressions": [
+    "polite and bored",
+    "judging with one raised eyebrow",
+    "snooty smirk while speaking",
+    "wide-eyed surprise"
+   ],
+   "ref_shot": "S02"
+  },
+  "VICTOR": {
+   "role": "the rich, calm mentor, early 60s",
+   "look": "man in his early 60s, completely bald shiny head, neat short snow-white beard, warm dark-brown eyes with laugh lines, thick white eyebrows, tanned skin, stocky confident build, no glasses",
+   "outfit": "deep navy velvet blazer over a black fine-knit turtleneck, charcoal trousers, brown suede loafers, gold watch",
+   "voice": "man in his early 60s, deep, warm, calm, amused voice, always the same voice",
+   "expressions": [
+    "calm reassuring smile",
+    "playful teasing wink",
+    "explaining while talking",
+    "big proud grin"
+   ],
+   "ref_shot": "S13"
+  }
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "ref": "S01",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "MIA"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Mia seated at the table facing camera, the blue lobster aquarium behind her, the waiter's white shirt sleeve and black vest just visible at the far left edge. Open menu and candle in front of her, wine glasses at left. She glances around the room, delighted, a small excited smile, hands in her lap. Red-wine satin dress, gold heart necklace.",
+   "action": "Mia glances around the restaurant, delighted, then looks across the table with a warm smile",
+   "lines": [
+    {
+     "who": "MIA",
+     "how": "warm and excited",
+     "say": "This place is amazing, babe."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S02",
+   "ref": "S02",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "WAITER"
+   ],
+   "framing": "Low-angle medium shot",
+   "first_frame": "The waiter standing beside the table, holding his small black notepad and silver pen, looking down his long nose with a bored, snooty expression, about to speak. Dark warm restaurant behind him, soft sconce lights.",
+   "action": "The waiter lifts his chin, bored, pen ready on the notepad",
+   "lines": [
+    {
+     "who": "WAITER",
+     "how": "dry and snooty",
+     "say": "What are you getting?"
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S03",
+   "ref": "S03",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Ryan seated at the table, leaning back in his chair with a smug, generous smile, one hand open in a casual 'order anything' gesture; the waiter's white sleeve and hand holding the notepad at the right edge of frame; candle in a glass at bottom right; warm restaurant behind him.",
+   "action": "Ryan leans back and opens one hand, generous and smug",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "smooth and confident",
+     "say": "Order whatever you want."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S04",
+   "ref": "S04",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "MIA"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Mia seated at the table facing camera, the blue lobster aquarium behind her, the waiter's white shirt sleeve and black vest just visible at the far left edge. Open menu and candle in front of her, wine glasses at left. She glances around the room, delighted, a small excited smile, hands in her lap. Red-wine satin dress, gold heart necklace.",
+   "action": "Mia looks down at the open menu for a moment, then up toward the waiter (off camera, left) and grins",
+   "lines": [
+    {
+     "who": "MIA",
+     "how": "playful",
+     "say": "The lobster, please."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S05",
+   "ref": "S05",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Ryan seated facing camera holding an open menu flat in both hands, the huge blue lobster aquarium directly behind him; he glances up from the menu with a tight, slightly nervous smile. Water glasses at left, a candle in an amber glass at right.",
+   "action": "Ryan glances at the prices, his smile tightens and he swallows, then he looks up toward the waiter (off camera, right)",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "quietly, trying to sound casual",
+     "say": "Water and bread, please."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S06",
+   "ref": "S06",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "WAITER",
+    "RYAN"
+   ],
+   "framing": "Over-the-shoulder shot",
+   "first_frame": "The back of Ryan's head (short dark-brown wavy hair) and shoulder blurred in the left foreground; the waiter in focus at right, holding notepad and pen, one eyebrow raised in disbelief, looking down at Ryan.",
+   "action": "The waiter raises one eyebrow, then leans in slightly with a smug smirk",
+   "lines": [
+    {
+     "who": "WAITER",
+     "how": "in disbelief",
+     "say": "Water and bread?"
+    },
+    {
+     "who": "WAITER",
+     "how": "with a smug smirk",
+     "say": "The bread is {$40|forty dollars}, sir."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S07",
+   "ref": "S07",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Close-up",
+   "first_frame": "Ryan's face at the table, eyes wide, frozen mid-swallow, the candlelit restaurant blurred behind him.",
+   "action": "Ryan freezes with wide eyes and swallows hard, then forces a casual little smile",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "small and nervous",
+     "say": "Just water."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S08",
+   "ref": "S08",
+   "type": "insert",
+   "set": "restaurant",
+   "characters": [],
+   "framing": "Top-down close-up of the white tablecloth",
+   "first_frame": "An open black leather check presenter with a long printed receipt inside; the bold total at the bottom clearly reads '$642'; other line items small and unreadable; a silver knife on the right and a fork on the left; a man's hand at the left edge just letting go of the presenter.",
+   "action": "The hand lets go of the open check presenter and slides out of the picture",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "soft leather tap, paper rustle",
+   "frame_text": "the receipt total reads '$642'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": "cut",
+     "under": 11
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "ref": "S09",
+   "type": "insert",
+   "set": "restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Point-of-view shot looking down below the table edge",
+   "first_frame": "Ryan's black shirt in the foreground, his smartphone resting on his thigh (dark jeans); the screen shows a simple white banking app with the account balance '$211' in large black numbers; the white tablecloth edge and the closed black check presenter at the top of frame.",
+   "action": "The hand on the phone shifts nervously, tiny movement only",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "a nervous gulp, restaurant murmur",
+   "frame_text": "the phone shows a simple bank app with the balance '$211'",
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "cut"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "ref": "S10",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "MIA"
+   ],
+   "framing": "Medium shot (same framing as F01)",
+   "first_frame": "Mia seated at the table facing camera, the blue lobster aquarium behind her, worried and concerned, reaching into a small black clutch on the table; candle and glasses on the table.",
+   "action": "Mia looks across at Ryan with concern and pulls her card from her clutch",
+   "lines": [
+    {
+     "who": "MIA",
+     "how": "gently",
+     "say": "Babe, let me get it."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S11",
+   "ref": "S11",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Ryan at the table, half rising from his chair, both palms up in a 'no, no' gesture, wide panicked fake smile, a bead of sweat on his temple; a closed black check presenter on the table, candle at right, warm restaurant behind.",
+   "action": "Ryan holds both palms up with a panicked fake smile, then stands up from his chair and steps away to the left",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "panicked",
+     "say": "No, no, I got it."
+    },
+    {
+     "who": "RYAN",
+     "how": "still smiling nervously",
+     "say": "I'm just gonna use the restroom real quick."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": [],
+   "camera_reason": "the reference camera tilts up a little as he stands"
+  },
+  {
+   "id": "S12",
+   "ref": "S12",
+   "type": "reaction",
+   "set": "restroom",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Over-the-shoulder from behind Ryan at the sink",
+   "first_frame": "He bends over splashing water on his face with both hands, his reflection visible in the mirror.",
+   "action": "Ryan splashes water on his face with both hands, then grips the sink and stares at himself in the mirror",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "splashing water, restroom echo, heavy breath",
+   "frame_text": "",
+   "sfx": [
+    {
+     "name": "splash",
+     "at": 0.83
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "ref": "S13",
+   "type": "dialogue",
+   "set": "restroom",
+   "characters": [
+    "VICTOR",
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Victor standing at the sink on the right, drying his hands with a white hand towel, turned toward Ryan, calm amused smile; Ryan's shoulder and the back of his head blurred at the far left edge of frame.",
+   "action": "Victor keeps drying his hands with the white towel, glances at Ryan with a calm smile and chuckles",
+   "lines": [
+    {
+     "who": "VICTOR",
+     "how": "calm and amused",
+     "say": "You're fine. Calm down, or I'm taking your girl."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet tiled room, soft towel",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S14",
+   "ref": "S14",
+   "type": "reaction",
+   "set": "restroom",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Extreme close-up",
+   "first_frame": "Ryan's face soaking wet, water dripping from his hair and chin, eyes huge and stunned, looking toward camera-right; warm blurred restroom lights behind.",
+   "action": "Frozen and stunned, he blinks twice while water drips from his hair and chin",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "dripping water, restroom echo",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S15",
+   "ref": "S15",
+   "type": "dialogue",
+   "set": "restroom",
+   "characters": [
+    "VICTOR",
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Victor standing at the sink on the right, drying his hands with a white hand towel, turned toward Ryan, calm amused smile; Ryan's shoulder and the back of his head blurred at the far left edge of frame.",
+   "action": "Victor points at Ryan's pocket",
+   "lines": [
+    {
+     "who": "VICTOR",
+     "how": "firm but friendly",
+     "say": "Open your phone."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet tiled room",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S16A",
+   "ref": "S16",
+   "type": "dialogue",
+   "set": "restroom",
+   "characters": [
+    "VICTOR",
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Victor facing camera in front of the gold-framed mirror, holding his smartphone up at chest height in his right hand with the screen turned toward the camera; the phone screen is completely plain bright white with no content; the phone is clearly visible and fairly large in frame; friendly, confident explaining expression; Ryan's shoulder blurred at the far left edge; white sink and gold faucet at the bottom of frame.",
+   "action": "Victor holds his phone up toward the camera and explains step by step, tapping the air with his free hand",
+   "lines": [
+    {
+     "who": "VICTOR",
+     "how": "warm and confident",
+     "say": "Go to {TRYMONTAGE.APP|try montage dot app}. Upload your client's raw video. Describe the edit in one sentence,"
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet tiled room",
+   "frame_text": "",
+   "sfx": [],
+   "screen": [
+    [
+     0,
+     "screens/a1.png"
+    ],
+    [
+     3.4,
+     "screens/a2.png"
+    ],
+    [
+     6.9,
+     "screens/a3.png"
+    ]
+   ]
+  },
+  {
+   "id": "S16B",
+   "ref": "S16",
+   "type": "dialogue",
+   "set": "restroom",
+   "characters": [
+    "VICTOR",
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Victor facing camera in front of the gold-framed mirror, holding his smartphone up at chest height in his right hand with the screen turned toward the camera; the phone screen is completely plain bright white with no content; the phone is clearly visible and fairly large in frame; friendly, confident explaining expression; Ryan's shoulder blurred at the far left edge; white sink and gold faucet at the bottom of frame.",
+   "action": "Victor keeps the phone up toward the camera and goes on explaining, more and more amused",
+   "lines": [
+    {
+     "who": "VICTOR",
+     "how": "warm and confident",
+     "say": "and it cuts it, captions it, polishes it. Download it, and send it to your client."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet tiled room",
+   "frame_text": "",
+   "sfx": [],
+   "screen": [
+    [
+     0,
+     "screens/b1.png"
+    ],
+    [
+     2.2,
+     "screens/b2.png"
+    ],
+    [
+     4.1,
+     "screens/b3.png"
+    ]
+   ]
+  },
+  {
+   "id": "S17",
+   "ref": "S17",
+   "type": "dialogue",
+   "set": "restroom",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Close-up",
+   "first_frame": "Ryan holding his phone in both hands just below his chin, staring down at it, teeth gritted, impatient and intense, face lit by the screen; dark warm background with a single blurred wall sconce.",
+   "action": "Ryan stares down at his phone, teeth gritted, impatient",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "muttering through his teeth",
+     "say": "Come on, come on."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet tiled room",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S18",
+   "ref": "S18",
+   "type": "insert",
+   "set": "restroom",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Close-up over Ryan's shoulder",
+   "first_frame": "His hands holding his phone (silver watch on the left wrist, silver bracelet on the right); the screen shows a white chat with a message bubble 'This edit is insane' and a green banner notification at the top reading 'Payment received $1,000.00'; dark warm background.",
+   "action": "The phone lifts slightly as he reacts",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet tiled room",
+   "frame_text": "a white chat with the bubble 'This edit is insane' and a green notification 'Payment received $1,000.00'",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "cut"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "ref": "S19",
+   "type": "insert",
+   "set": "restaurant",
+   "characters": [],
+   "framing": "Close-up",
+   "first_frame": "Ryan's hand tapping a black credit card on a dark grey handheld card payment terminal held by the waiter's hand (white shirt cuff); the terminal screen is dim grey and blank; white tablecloth below, candlelit restaurant blurred behind.",
+   "action": "He taps the black card on the terminal, its screen lights up green with a white check mark, and the waiter pulls the terminal away",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 1.54
+    }
+   ],
+   "action_at": 0.9
+  },
+  {
+   "id": "S20",
+   "ref": "S20",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "MIA"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Mia at the table, a huge red cooked lobster on a white plate with lemon and greens in front of her, the blue aquarium behind her, a tall candle at left, the blurred back of Ryan's shoulder at the left edge; she looks toward Ryan with a sly, knowing smile.",
+   "action": "Mia tilts her head and looks at Ryan with a sly, knowing smile",
+   "lines": [
+    {
+     "who": "MIA",
+     "how": "amused",
+     "say": "You okay?"
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S21",
+   "ref": "S21",
+   "type": "dialogue",
+   "set": "restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Ryan at the table, his own huge red cooked lobster on a white plate in front of him, the blue aquarium behind him, relaxed, eyes half closed, content smile.",
+   "action": "Ryan leans back, his eyes close, deeply relaxed, and he smiles",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "slow and content",
+     "say": "Never been better."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "quiet upscale restaurant, soft murmur, light cutlery",
+   "frame_text": "",
+   "sfx": []
+  },
+  {
+   "id": "S22",
+   "ref": "S22",
+   "type": "card",
+   "text": "1 YEAR LATER",
+   "seconds": 1.0
+  },
+  {
+   "id": "S23",
+   "ref": "S23",
+   "type": "montage",
+   "set": "beach",
+   "characters": [
+    "RYAN",
+    "MIA"
+   ],
+   "framing": "Wide shot from behind",
+   "first_frame": "Ryan (loose white linen shirt, rolled beige linen trousers, barefoot) and Mia (flowing white sundress, barefoot, long brown hair) walking hand in hand along the shoreline toward a golden sunset, gentle waves, warm orange sky.",
+   "action": "They walk hand in hand along the shoreline away from the camera while waves wash over their feet",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "gentle waves",
+   "frame_text": "",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "loose white linen shirt, rolled beige linen trousers, barefoot",
+    "MIA": "flowing white sundress, barefoot"
+   }
+  },
+  {
+   "id": "S24",
+   "ref": "S24",
+   "type": "montage",
+   "set": "home",
+   "characters": [
+    "RYAN",
+    "MIA"
+   ],
+   "framing": "Medium two-shot",
+   "first_frame": "Ryan (dark green zip hoodie over a white tee) and Mia (chunky cream knit sweater) crouching close together hugging a fluffy golden retriever puppy who licks Mia's cheek; she laughs with eyes closed, he smiles at her; bright cozy room.",
+   "action": "The puppy licks Mia's cheek, she laughs with closed eyes, Ryan smiles and pets the puppy",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "happy puppy, soft laughter, no words",
+   "frame_text": "",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "dark green zip hoodie over a white tee",
+    "MIA": "chunky cream knit sweater"
+   }
+  },
+  {
+   "id": "S25",
+   "ref": "S25",
+   "type": "montage",
+   "set": "snow street",
+   "characters": [
+    "RYAN",
+    "MIA"
+   ],
+   "framing": "Wide shot",
+   "first_frame": "Snowy city street at night with warm shop windows, string lights and street lamps; Ryan (black puffer jacket, jeans, brown boots) and Mia (long camel wool coat, cream scarf) walk toward camera arm in arm, a young golden retriever on a red leash trotting ahead.",
+   "action": "They walk toward the camera arm in arm, the golden retriever trots ahead on its red leash",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "footsteps crunching in snow",
+   "frame_text": "",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "black puffer jacket, jeans, brown boots",
+    "MIA": "long camel wool coat, cream scarf"
+   }
+  },
+  {
+   "id": "S26",
+   "ref": "S26",
+   "type": "montage",
+   "set": "family dining room",
+   "characters": [
+    "RYAN",
+    "MIA"
+   ],
+   "framing": "Wide shot",
+   "first_frame": "Warm holiday family dinner in a cozy dining room, chandelier, roast turkey and dishes on a long wooden table, a snowy window behind; Ryan (navy knit sweater) and Mia (burgundy knit dress) seated among smiling grandparents, parents and two small kids, everyone laughing.",
+   "action": "Everyone laughs warmly and Mia leans on Ryan's shoulder",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "warm laughter and table murmur, no clear words",
+   "frame_text": "",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "navy knit sweater",
+    "MIA": "burgundy knit dress"
+   }
+  },
+  {
+   "id": "S27",
+   "ref": "S27",
+   "type": "montage",
+   "set": "winter restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Ryan alone at a candlelit restaurant table in front of a large window with snow falling outside at night, wearing a tailored black suit, white open-collar shirt and his silver chain; in front of him a whole red lobster on a plate AND a basket of bread rolls, a water glass and a candle; he looks down at his phone with a satisfied smirk.",
+   "action": "Ryan smirks at his phone, satisfied",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "soft restaurant murmur",
+   "frame_text": "",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "tailored black suit, white open-collar shirt, silver chain"
+   }
+  },
+  {
+   "id": "S28",
+   "ref": "S28",
+   "type": "montage",
+   "set": "winter restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Close-up over Ryan's shoulder",
+   "first_frame": "His hand (black suit sleeve, white shirt cuff, silver watch) holds his phone above the restaurant table; the screen shows a clean white payments app with a large balance '$24,000.00' and a list of rows each reading '+$1,000.00 Client edit'; red lobster claws and bread rolls blurred on the table below.",
+   "action": "His thumb scrolls slowly through the list of payments",
+   "lines": [],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "soft restaurant murmur",
+   "frame_text": "a white payments app with the balance '$24,000.00' and rows that each read '+$1,000.00 Client edit'",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "tailored black suit, white open-collar shirt, silver chain"
+   }
+  },
+  {
+   "id": "S29",
+   "ref": "",
+   "type": "cta",
+   "set": "winter restaurant",
+   "characters": [
+    "RYAN"
+   ],
+   "framing": "Medium shot",
+   "first_frame": "Ryan alone at a candlelit restaurant table in front of a large window with snow falling outside at night, wearing a tailored black suit, white open-collar shirt and his silver chain; in front of him a whole red lobster on a plate AND a basket of bread rolls, a water glass and a candle; he looks down at his phone with a satisfied smirk.",
+   "action": "Ryan looks up from his phone straight into the camera with a confident grin",
+   "lines": [
+    {
+     "who": "RYAN",
+     "how": "confident and friendly",
+     "say": "Comment MONTAGE and I'll send you the link."
+    }
+   ],
+   "camera": "locked",
+   "last_frame": "",
+   "sound": "soft restaurant murmur",
+   "frame_text": "",
+   "sfx": [],
+   "outfits": {
+    "RYAN": "tailored black suit, white open-collar shirt, silver chain"
+   }
+  }
+ ],
+ "music": {
+  "mode": "bed_then_song"
+ },
+ "captions": {
+  "y": 0.5
+ }
+}

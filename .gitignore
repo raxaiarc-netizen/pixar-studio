@@ -1,0 +1,11 @@
+.venv/
+vendor/
+projects/*
+!projects/.gitkeep
+inbox/*
+!inbox/.gitkeep
+current_project
+.env
+__pycache__/
+*.pyc
+.DS_Store
