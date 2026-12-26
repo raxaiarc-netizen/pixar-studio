@@ -9,3 +9,6 @@ current_project
 __pycache__/
 *.pyc
 .DS_Store
+
+# your own characters stay on your computer
+characters/*/

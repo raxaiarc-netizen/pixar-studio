@@ -29,7 +29,7 @@ Ignore the captions and logos printed over the reference. They are not part of t
 - `expressions`: the four faces the story needs
 - `ref_shot`: the shot where this type of person is easiest to see
 
-*The user's own character:* if they say "me" or "my character", use `"ME": {"library": "me", "voice": "..."}`. The sheet in `characters/me/` is used and never redesigned.
+*The user's own character:* if they say "me" or "my character", use `"ME": {"library": "me", "voice": "..."}`. The sheet in `characters/me/` is used and never redesigned. If that folder is not there, ask the user for their character sheet and save it as `characters/me/sheet.jpg`.
 
 **shots.** For each one:
 
