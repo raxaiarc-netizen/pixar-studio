@@ -80,6 +80,8 @@ def clip_line(plan, s):
     for l in s.get('lines', []):
         t += f" {l['who']} says{(' ' + l['how']) if l.get('how') else ''}: \"{spoken(l['say'])}\"."
     t += (f" Only {' and '.join(sorted(who))} speak{'s' if len(who) == 1 else ''}; everybody else keeps the mouth closed." if who else ' No dialogue, nobody speaks.')
+    if s.get('ending') and not s.get('last_frame'):
+        t += f" At the end: {s['ending'].rstrip('.')}."
     if s.get('last_frame'):
         t += f" The clip ends exactly like {s['id']}_last.jpg: {s['last_frame'].rstrip('.')}."
     if s.get('screen'):

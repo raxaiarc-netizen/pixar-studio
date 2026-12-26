@@ -1,6 +1,6 @@
 # Example: "She couldn't believe it"
 
-A finished, approved reel (57 s, 29 clips and one card). `plan.json` is the complete plan. Copy its way of writing:
+A finished, approved reel (57 s, 29 clips and one card). `plan.json` is the complete plan. The lines are shown in new wording, as every new plan needs. Copy its way of writing:
 
 - S01: a normal talking shot. S06: two lines and a price that is spoken differently from how it is shown.
 - S08, S09: close-ups with readable text. S12: a silent reaction with a sound effect at an exact second.

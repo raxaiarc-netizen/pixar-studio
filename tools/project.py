@@ -98,8 +98,9 @@ def approve(argv):
     ok = load(path, {})
     if a.step in ('plan', 'frames'):
         import check
-        if not check.run(P, a.step, quiet=True):
-            die(f'the {a.step} still has problems. Run:  python3 pixar.py check {a.step}')
+        for step in ('plan', 'sheets') if a.step == 'plan' else ('frames',):
+            if not check.run(P, step, quiet=True):
+                die(f'this cannot be approved yet. Run:  python3 pixar.py check {step}')
     ok[a.step] = dict(by=a.by, when=datetime.datetime.now().isoformat(timespec='minutes'), mark=state.mark(P, get_plan(P), a.step))
     save(path, ok)
     print(f'Saved: {a.step} approved. Now run:  python3 pixar.py next')

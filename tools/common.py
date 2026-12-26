@@ -35,7 +35,7 @@ if os.path.exists(os.path.join(ROOT, 'config.json')):
 
 
 def die(msg):
-    print('STOP: ' + msg)
+    print('STOP: ' + msg, file=sys.__stdout__, flush=True)          # also visible while a check runs silently
     sys.exit(1)
 
 

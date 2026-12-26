@@ -41,6 +41,7 @@ Ignore the captions and logos printed over the reference. They are not part of t
 | `action` | what happens, in order, with small clear movements. One or two actions, not five |
 | `lines` | who, how (the feeling), say (the exact words) |
 | `camera` | already filled in from the reference. See below |
+| `ending` | only if the shot ends in a very different picture (STUDY.md marks these): she throws herself on her back, the box is open |
 | `last_frame` | almost always empty. See below |
 | `sound` | sounds of the scene only, like "restaurant murmur, a chair scrapes". Never music |
 | `frame_text` | text that must be readable IN the picture, with its exact spelling |
@@ -70,6 +71,8 @@ We measured 135 shots of successful Pixar reels: **120 were completely locked (8
 
 ## Lines
 - One or two short lines per shot. At most 24 words: a clip is 10 s at most. Longer: split into S14A and S14B.
+- New wording, same meaning. "I post every single day!" can become "Three hundred videos this year!" `check` refuses copied lines.
+- A sentence is never broken over two clips.
 - Same length as in the reference, or the lips run out of time.
 - Write words as they are SPOKEN. Mark what the caption SHOWS: `{$40|forty dollars}`, `{MYSITE.COM|my site dot com}`.
 - The speaker is in `characters` of that shot, with a visible face. A voice from outside the picture: `"offscreen": true`. Use that rarely.

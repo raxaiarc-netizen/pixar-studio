@@ -19,7 +19,7 @@ If the user sends a video or a link, that is the reference: `python3 pixar.py ne
 1. Do one step at a time, in the order `next` gives. Do not skip a step. Do not write your own scripts.
 2. Read the guide that `next` names before you do the step.
 3. LOOK at pictures when it says LOOK. Open the image file. Do not guess what is in it. If you cannot open images, tell the user you need a model that can see.
-4. `approve plan` and `approve frames` need a real yes from the user. Show them the work, stop, and wait. Never approve for them.
+4. `approve plan` and `approve frames` need a real yes from the user. Show them the work, stop, and wait. Never approve for them. The plan is approved together with the character sheets, so the sheets come first.
 5. The camera is LOCKED unless the reference camera moves in that shot.
 6. The speaker's face is visible while they speak.
 7. New faces for everybody. No real people, no celebrities, no copied characters, no logos of others. The only exception is the user's own character in `characters/`.

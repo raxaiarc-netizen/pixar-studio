@@ -9,6 +9,8 @@ Raw AI video is crisp, contrasty and pink. The reels that work are soft, warm an
 4. **Colour:** skin from pink to golden peach, everything a little warmer, slightly less colour.
 5. **A trace of grain**, so the sky does not show bands. No vignette.
 
+`build` compares our clips with the reference and sets warmth, skin tone, colour strength, softness and glow for this reel. A set that is already warm does not get warmer.
+
 - Shots with `frame_text` or an app screen get half the strength, so the text stays sharp.
 - If our set is darker than the reference, the middle tones are lifted a little by themselves.
 

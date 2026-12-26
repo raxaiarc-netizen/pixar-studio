@@ -54,6 +54,43 @@ def find_cuts(A, fps):
     return cuts + [len(A)]
 
 
+def alike(a, b):
+    """how much two small frames show the same picture (1 = the same)"""
+    x, y = (cv2.resize(cv2.cvtColor(f, cv2.COLOR_BGR2GRAY), (32, 32), interpolation=cv2.INTER_AREA).astype(np.float32).ravel() for f in (a, b))
+    return float(np.corrcoef(x, y)[0, 1]) if x.std() > 1 and y.std() > 1 else 0.0
+
+
+def join_splinters(A, cuts, fps):
+    """a piece under half a second that shows the same picture as its neighbour is a jump inside one shot, not a shot of its own"""
+    cuts, i = list(cuts), 1
+    while i < len(cuts) - 1:
+        a, c, b = cuts[i - 1], cuts[i], cuts[i + 1]
+        if min(c - a, b - c) < .5 * fps and alike(A[c - 1], A[c]) > .8:
+            cuts.pop(i)
+        else:
+            i += 1
+    return cuts
+
+
+def share_words(words, spans):
+    """every sentence goes completely to the shot that holds most of it: a sentence may never be broken over two clips"""
+    out, sent = [[] for _ in spans], []
+
+    def give():
+        if sent:
+            m = [sum(a <= (w['start'] + w['end']) / 2 < b for w in sent) for a, b in spans]
+            out[int(np.argmax(m)) if max(m) else -1].extend(sent)
+            sent.clear()
+    for w in words:
+        if sent and w['start'] - sent[-1]['end'] > .9:
+            give()
+        sent.append(w)
+        if w['w'][-1:] in '.?!':
+            give()
+    give()
+    return [' '.join(w['w'] for w in o) for o in out]
+
+
 def camera(gray, fps):
     """follow the background: how did the camera move from the first to the last frame of the shot"""
     cv2.setNumThreads(1)
@@ -149,7 +186,7 @@ def main():
     B = A[:, int(round(y0 * H)):int(round(y1 * H)), int(round(x0 * W)):int(round(x1 * W))]
     asp = (x1 - x0) * info['w'] / ((y1 - y0) * info['h'])
     layout = 'square' if 0.85 < asp < 1.18 else 'vertical' if asp <= 0.85 else 'landscape'
-    cuts = find_cuts(B, fps)
+    cuts = join_splinters(B, find_cuts(B, fps), fps)
     pairs = list(zip(cuts, cuts[1:]))
     with ProcessPoolExecutor(min(6, os.cpu_count() or 2)) as ex:
         cams = list(ex.map(_cam, [([cv2.cvtColor(f, cv2.COLOR_BGR2GRAY) for f in B[a:b]], fps) for a, b in pairs]))
@@ -157,15 +194,14 @@ def main():
     os.makedirs(d, exist_ok=True)
     box = [int(round(v)) for v in (x0 * info['w'], y0 * info['h'], x1 * info['w'], y1 * info['h'])]
     want, S = {}, []
+    said = share_words(words, [(a / fps, b / fps) for a, b in pairs])
     for i, (a, b) in enumerate(pairs):
         sid, e = f'S{i + 1:02d}', 1 if b - a > 6 else 0         # stay clear of blended frames at the cut
         for tag, k in (('first', a + e), ('mid', (a + b) // 2), ('last', b - 1 - e)):
             want.setdefault(k, []).append((sid, tag))
         lab = cv2.cvtColor(B[a:b:max(1, (b - a) // 6)].reshape(-1, B.shape[2], 3), cv2.COLOR_BGR2Lab)
-        mid = [(w['start'] + w['end']) / 2 for w in words]
-        ws = [w['w'] for w, m in zip(words, mid) if a / fps <= m and (m < b / fps or i == len(pairs) - 1)]
         S.append(dict(id=sid, start=round(a / fps, 3), end=round(b / fps, 3), length=round((b - a) / fps, 2), camera=cams[i],
-                      words=' '.join(ws), brightness=round(float(lab[..., 0].mean()) / 2.55, 1)))
+                      words=said[i], likeness=round(alike(B[a + e], B[b - 1 - e]), 2), brightness=round(float(lab[..., 0].mean()) / 2.55, 1)))
     cap, n, pics = cv2.VideoCapture(src), 0, {}
     while True:
         ok, f = cap.read()
@@ -194,8 +230,8 @@ def main():
     md = ['# What the reference is', '', f'- {dur:.1f} s, {len(S)} shots, median shot {st["median_shot"]} s, picture layout: **{layout}**',
           f'- Camera: {locked} of {len(S)} shots are locked',
           f'- Background sound: {snd.get("background_under_voice_db", "-")} dB under the voice. Music alone (nobody speaks) at seconds: {snd.get("music_alone_seconds") or "none"}',
-          '', '| shot | time | length | camera | words heard (may contain mistakes) |', '|---|---|---|---|---|']
-    md += [f"| {s['id']} | {s['start']:.1f}-{s['end']:.1f} | {s['length']} | {s['camera']['move']} | {s['words']} |" for s in S]
+          '', '| shot | time | length | camera | from first to last picture | words heard (may contain mistakes) |', '|---|---|---|---|---|---|']
+    md += [f"| {s['id']} | {s['start']:.1f}-{s['end']:.1f} | {s['length']} | {s['camera']['move']} | {'**ends in a different picture: look**' if s['likeness'] < .6 else 'small change'} | {s['words']} |" for s in S]
     open(os.path.join(P, 'ref', 'STUDY.md'), 'w', encoding='utf-8').write('\n'.join(md) + '\n')
     pf = os.path.join(P, 'plan.json')
     if os.path.exists(pf):

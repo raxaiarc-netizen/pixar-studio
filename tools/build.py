@@ -317,11 +317,13 @@ def main():
         tl.append(g)
     total = t / FPS
     look, jobs, files = plan.get('look', {}), [], []
+    import fitlook
+    fitted = fitlook.fit(P, plan)                               # warmth, skin, softness: what this reference needs
     code = [VERSION, hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'grade.py'), 'rb').read()).hexdigest()[:6]]
     for g in tl:
         src = None if g['src'] == 'CARD' else video_source(P, g['src'])
         text = g['src'] in edl['text_shots']
-        L = dict(strength=.5 if text else 1.0, lift=0.0, params=dict(look.get('params', {}), **({'bloom_area_floor': .15} if text else {})))
+        L = dict(strength=.5 if text else 1.0, lift=0.0, params=dict(fitted, **look.get('params', {}), **({'bloom_area_floor': .15} if text else {})))
         L['strength'] *= float(look.get('strength', 1.0))
         r = refs.get(by[g['src']].get('ref')) if src else None
         if r and 'lift' not in look:                            # our set came out darker than the reference: lift the middle tones a little

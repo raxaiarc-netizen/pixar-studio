@@ -84,7 +84,7 @@
     {
      "who": "MIA",
      "how": "warm and excited",
-     "say": "This place is amazing, babe."
+     "say": "I can't believe we're here, babe."
     }
    ],
    "camera": "locked",
@@ -108,7 +108,7 @@
     {
      "who": "WAITER",
      "how": "dry and snooty",
-     "say": "What are you getting?"
+     "say": "And what will it be?"
     }
    ],
    "camera": "locked",
@@ -132,7 +132,7 @@
     {
      "who": "RYAN",
      "how": "smooth and confident",
-     "say": "Order whatever you want."
+     "say": "Have anything you like."
     }
    ],
    "camera": "locked",
@@ -156,7 +156,7 @@
     {
      "who": "MIA",
      "how": "playful",
-     "say": "The lobster, please."
+     "say": "Then I'll take the lobster."
     }
    ],
    "camera": "locked",
@@ -180,7 +180,7 @@
     {
      "who": "RYAN",
      "how": "quietly, trying to sound casual",
-     "say": "Water and bread, please."
+     "say": "Just bread and water for me."
     }
    ],
    "camera": "locked",
@@ -205,12 +205,12 @@
     {
      "who": "WAITER",
      "how": "in disbelief",
-     "say": "Water and bread?"
+     "say": "Only bread and water?"
     },
     {
      "who": "WAITER",
      "how": "with a smug smirk",
-     "say": "The bread is {$40|forty dollars}, sir."
+     "say": "The bread costs {$40|forty dollars}, sir."
     }
    ],
    "camera": "locked",
@@ -234,7 +234,7 @@
     {
      "who": "RYAN",
      "how": "small and nervous",
-     "say": "Just water."
+     "say": "Water is fine."
     }
    ],
    "camera": "locked",
@@ -303,7 +303,7 @@
     {
      "who": "MIA",
      "how": "gently",
-     "say": "Babe, let me get it."
+     "say": "Hey, I can pay for this."
     }
    ],
    "camera": "locked",
@@ -327,12 +327,12 @@
     {
      "who": "RYAN",
      "how": "panicked",
-     "say": "No, no, I got it."
+     "say": "No way, this is on me."
     },
     {
      "who": "RYAN",
      "how": "still smiling nervously",
-     "say": "I'm just gonna use the restroom real quick."
+     "say": "Give me one minute, I'll be right back."
     }
    ],
    "camera": "locked",
@@ -340,7 +340,8 @@
    "sound": "quiet upscale restaurant, soft murmur, light cutlery",
    "frame_text": "",
    "sfx": [],
-   "camera_reason": "the reference camera tilts up a little as he stands"
+   "camera_reason": "the reference camera tilts up a little as he stands",
+   "ending": "he stands beside his chair, turned to the left, one hand raised"
   },
   {
    "id": "S12",
@@ -363,7 +364,8 @@
      "name": "splash",
      "at": 0.83
     }
-   ]
+   ],
+   "ending": "he lifts his dripping face and stares at himself in the mirror, shocked"
   },
   {
    "id": "S13",
@@ -381,7 +383,7 @@
     {
      "who": "VICTOR",
      "how": "calm and amused",
-     "say": "You're fine. Calm down, or I'm taking your girl."
+     "say": "Relax, kid. Breathe, or she's leaving with me."
     }
    ],
    "camera": "locked",
@@ -424,7 +426,7 @@
     {
      "who": "VICTOR",
      "how": "firm but friendly",
-     "say": "Open your phone."
+     "say": "Take out your phone."
     }
    ],
    "camera": "locked",
@@ -526,7 +528,7 @@
     {
      "who": "RYAN",
      "how": "muttering through his teeth",
-     "say": "Come on, come on."
+     "say": "Please, please, hurry up."
     }
    ],
    "camera": "locked",
@@ -595,7 +597,7 @@
     {
      "who": "MIA",
      "how": "amused",
-     "say": "You okay?"
+     "say": "Feeling better?"
     }
    ],
    "camera": "locked",
@@ -619,7 +621,7 @@
     {
      "who": "RYAN",
      "how": "slow and content",
-     "say": "Never been better."
+     "say": "Best night of my life."
     }
    ],
    "camera": "locked",

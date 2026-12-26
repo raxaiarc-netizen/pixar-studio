@@ -1,4 +1,5 @@
 """Test the work of a step. Prints exactly what is wrong and how to fix it."""
+import difflib
 import json
 import os
 import re
@@ -95,6 +96,12 @@ def check_plan(P):
                 bad.append(f'{i}: {l["who"]} speaks but is not in the picture. Show the speaker\'s face (add to "characters"), or set "offscreen": true on the line')
             if re.search(r'\d|\b\w+\.(com|app|io|ai|net|org)\b|\$', spoken(l.get('say', ''))):
                 bad.append(f'{i}: write numbers and web addresses as they are SPOKEN and mark what is shown, like {{$40|forty dollars}} or {{MYSITE.COM|my site dot com}}')
+            if l.get('say', '').rstrip('"\' ')[-1:] not in ('.', '?', '!', ',', '-', '…'):
+                bad.append(f'{i}: the line "{l.get("say")}" is broken off (no . ? or ! at the end). A sentence must be complete inside one clip')
+        if r and r.get('likeness', 1) < .6 and r['camera']['move'] != 'fast move' and not s.get('ending') and not s.get('last_frame') and s['type'] != 'card' and s.get('ref') == i:
+            bad.append(f'{i}: the reference shot ends in a very different picture. Open ref/shots/{i}_last.jpg and write in "ending" how the shot ends (also say it in "action")')
+        if r and r['length'] < .5 and not s.get('lines') and s.get('ref') == i:
+            warn.append(f'{i}: only {r["length"]} s in the reference. If it shows the same picture as the shot before, delete it here and add "also_ref": ["{i}"] to that shot. That saves a clip')
         if s['type'] in ('dialogue', 'cta') and not s.get('lines'):
             bad.append(f'{i}: a {s["type"]} shot needs "lines"')
         if s['type'] in ('insert', 'montage', 'reaction') and s.get('lines'):
@@ -119,6 +126,14 @@ def check_plan(P):
         bad.append(f'reference shots {", ".join(lost)} are not in the plan. Add them, or explain in "dropped_shots_reason"')
     if len(real_shots(plan)) > len(ref) + 6 and ref:
         bad.append(f'{len(real_shots(plan))} clips for a reference with {len(ref)} shots is too many. Stay close to the reference')
+    same = []
+    for s in real_shots(plan):
+        a, b = [norm(w) for w in line_text(s).split() if norm(w)], [norm(w) for w in ref.get(s.get('ref'), {}).get('words', '').split()]
+        if len(a) >= 4 and difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() > .8:
+            same.append(s['id'])
+    if len(same) > 1 and not plan.get('same_words_ok'):
+        bad.append(f'the lines in {", ".join(same)} are copied word for word from the reference. Say the same thing in new words with the same length. '
+                   'Only if the user owns the video or has permission: "same_words_ok": "what the user said"')
     lock = [s for s in real_shots(plan) if s['camera'] == 'locked']
     if len(lock) < 0.6 * len(real_shots(plan)):
         warn.append(f'only {len(lock)} of {len(real_shots(plan))} shots are locked. Good Pixar reels lock about 9 of 10')
